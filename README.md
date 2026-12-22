@@ -1,4 +1,4 @@
-# KHAN
+# KHANGARID BAT-ULZII
 
 Software engineer working on real-time computer vision, human motion understanding, and interactive systems.
 
