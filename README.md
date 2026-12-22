@@ -1,8 +1,6 @@
-# KHAN
+# Software Engineer / Product Developer
 
-**Software Engineer / Product Developer · Seoul**
-
-I build native applications and interactive systems, taking ownership of system architecture, reliable input handling, and testable implementation.
+I build real-time input systems and interactive software, with a focus on computer vision, motion recognition, system architecture, and reliable implementation.
 
 [Portfolio](https://khangarid.site) · [LinkedIn](https://www.linkedin.com/in/khangarid-bat-ulzii/)
 
